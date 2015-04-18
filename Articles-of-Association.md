@@ -57,9 +57,9 @@ informed application of medical knowledge.
 
   * [(I) General](#toc-4.1)
 
-  * [(II) Erwerb der Mitgliedschaft](#toc-4.2)
+  * [(II) Becoming a member](#toc-4.2)
 
-  * [(III) Loss of membership](#toc-2.3)
+  * [(III) Loss of membership](#toc-4.3)
 
   * [(IV) Membership fees](#toc-4.4)
 
