@@ -25,7 +25,7 @@ and the environment.
 
 Medicine, as a scientific discipline for the diagnosis, treatment and
 prevention of illness, is necessarily based on empirical observation –
-it requires evidence backed by data. However, we still lack approaches
+it requires evidence backed by data. However, we are still short of approaches
 aiming to create a freely accessible pool of medical data that can be
 used to derive useful information for both doctors and patients. In
 addition, the commercial use of medical data hinders cooperation between
@@ -33,9 +33,9 @@ medical professionals and makes it harder for patients to obtain the
 information they need. As a result, many opportunities for improving
 health are missed.
 
-The Open Medicine Initiative aims to activate the potential of
-community-oriented individuals in order to strengthen the patient as an
-autonomous decision-maker in questions concerning their own health (→
+The Open Medicine Initiative e.V. aims to activate the potential of
+community-oriented individuals in order to strengthen the patients as
+autonomous decision-makers in questions concerning their own health (→
 patient empowerment). We are therefore seeking to combine the medical
 expertise of patients and professionals by using modern data processing
 techniques such that medical data can be collected, evaluated and
