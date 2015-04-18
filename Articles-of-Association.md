@@ -511,7 +511,6 @@ informed application of medical knowledge.
 
 <a name="toc-10"></a>
 ## § 10 Transparency 
-    -----------------
 
 <a name="toc-10.1"></a>
 ### (I) Documentation
