@@ -1,9 +1,3 @@
-**Articles of Association**
-
-*Open Medicine Initiative e.V.*
-
-*Version from 26-03-2015*
-
 # Preamble
 
 As human beings, our personal health is an invaluable asset which we
